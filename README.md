@@ -2,6 +2,8 @@
 
 <h1 align="center">TraderWAI · MCP server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-leonardo-mazzitelli-traderwai-mcp-09c18340/badge.svg)](https://www.tensorblock.co/mcp/servers/github-leonardo-mazzitelli-traderwai-mcp-09c18340)
+
 <p align="center"><b>Backtest, automate and trade from ChatGPT, Claude, Cursor or Grok.</b><br>
 A remote MCP server that connects the AI you already use to your own trading account.</p>
 
